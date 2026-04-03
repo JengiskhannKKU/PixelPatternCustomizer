@@ -1,0 +1,54 @@
+[
+  {
+    "id": "c1",
+    "name": "ชุมชนทอผ้าบ้านนาหว้า",
+    "name_en": "Ban Na Wa Weaving Community",
+    "province": "นครพนม",
+    "province_en": "Nakhon Phanom",
+    "description": "ชุมชนบ้านนาหว้าขึ้นชื่อด้านการทอผ้าไหมมัดหมี่ที่สืบทอดกันมากว่า 200 ปี ลวดลายสะท้อนวิถีชีวิตริมแม่น้ำโขง",
+    "description_en": "Ban Na Wa is renowned for its mudmee silk weaving, passed down for over 200 years. The patterns reflect life along the Mekong River.",
+    "established": "พ.ศ. 2310",
+    "members": 48,
+    "image": "/images/community-1.jpg",
+    "color": "#8B4513"
+  },
+  {
+    "id": "c2",
+    "name": "กลุ่มทอผ้าซิ่นตีนจกแม่แจ่ม",
+    "name_en": "Mae Chaem Tin Jok Weaving Group",
+    "province": "เชียงใหม่",
+    "province_en": "Chiang Mai",
+    "description": "ผ้าซิ่นตีนจกแม่แจ่มเป็นมรดกทางวัฒนธรรมของชาวไทยวน ลวดลายเป็นรูปเรขาคณิตที่ซับซ้อน สะท้อนความศรัทธาทางพุทธศาสนา",
+    "description_en": "Mae Chaem Tin Jok is a cultural heritage of the Thai Yuan people. The intricate geometric patterns reflect Buddhist faith.",
+    "established": "พ.ศ. 2400",
+    "members": 62,
+    "image": "/images/community-2.jpg",
+    "color": "#4B0082"
+  },
+  {
+    "id": "c3",
+    "name": "กลุ่มทอผ้าไหมสุรินทร์",
+    "name_en": "Surin Silk Weaving Group",
+    "province": "สุรินทร์",
+    "province_en": "Surin",
+    "description": "ผ้าไหมสุรินทร์มีชื่อเสียงในด้านสีสันสดใสและลวดลายที่ได้รับอิทธิพลจากวัฒนธรรมเขมร ช่างทอใช้ไหมธรรมชาติและสีธรรมชาติ",
+    "description_en": "Surin silk is famous for its vibrant colors and patterns influenced by Khmer culture. Weavers use natural silk and natural dyes.",
+    "established": "พ.ศ. 2250",
+    "members": 95,
+    "image": "/images/community-3.jpg",
+    "color": "#8B0000"
+  },
+  {
+    "id": "c4",
+    "name": "กลุ่มทอผ้ายกดอกลำพูน",
+    "name_en": "Lamphun Yok Dok Weaving Group",
+    "province": "ลำพูน",
+    "province_en": "Lamphun",
+    "description": "ผ้ายกดอกลำพูนเป็นผ้าอัตลักษณ์ที่สร้างชื่อเสียงให้ลำพูน ลวดลายนูนเด่นเกิดจากเทคนิคการทอพิเศษที่สืบทอดกันมาหลายชั่วอายุคน",
+    "description_en": "Lamphun Yok Dok fabric is the iconic textile of Lamphun. The raised floral patterns come from specialized weaving techniques passed down through generations.",
+    "established": "พ.ศ. 2350",
+    "members": 37,
+    "image": "/images/community-4.jpg",
+    "color": "#DAA520"
+  }
+]
